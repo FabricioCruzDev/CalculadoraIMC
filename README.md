@@ -49,6 +49,11 @@ Foi desenvolvido **antes** de assistir à aula correspondente.
 | 35 – 39,99      | Obesidade grau II (severa)     |
 | Acima de 40     | Obesidade grau III (mórbida)   |
 
+
+Obs.: IMC é uma ferramenta de triagem e não um diagnóstico definitivo da
+composição corporal ou da saúde de um indivíduo, consulte um profissional
+de saúde.
+
 ---
 
 ## Pré-requisitos
