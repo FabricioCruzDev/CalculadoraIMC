@@ -24,7 +24,7 @@ class IMC {
         return this.altura;
     }
 
-    public double calcularIMC(double peso, double altura) {
+    public double calcularIMC() {
         return peso/ (altura * altura);
     }   
 }
@@ -33,9 +33,8 @@ public class CalculadoraIMC{
     public static void main(String[] args) {
         IMC imc = new IMC(95.0, 1.80);
         
-        double resultado = imc.calcularIMC(imc.getPeso(), imc.getAltura());
+        double resultado = imc.calcularIMC();
 
-        System.out.println("O IMC é igual a: " + resultado);
-        
+        System.out.println("O IMC é igual a: " + resultado);       
     }
 }
