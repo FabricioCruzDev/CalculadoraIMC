@@ -1,0 +1,70 @@
+/* Estiliza o VBox principal (raiz da Scene) */
+.root {
+    -fx-background-color: #f1f5f9;
+    -fx-padding: 35px;
+    -fx-spacing: 20px;
+    -fx-alignment: center;
+}
+
+/* Estiliza o GridPane como o card branco */
+.grid-pane {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 16px;
+    -fx-padding: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.08), 20, 0, 0, 8);
+}
+
+.label.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+    -fx-padding: 0 0 10px 0; /* Dá um respiro extra abaixo do título */
+}
+
+/* Estiliza todos os Labels (Peso, Altura e Resultado) */
+.label {
+    -fx-font-family: "Segoe UI", "System", sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #475569;
+}
+
+/* Estiliza todos os TextFields */
+.text-field {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 14px;
+    -fx-text-fill: #0f172a;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.text-field:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #6366f1;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.25), 8, 0, 0, 0);
+}
+
+/* Estiliza o Botão */
+.button {
+    -fx-background-color: linear-gradient(to bottom right, #6366f1, #4f46e5);
+    -fx-background-radius: 10px;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 32px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #4f46e5, #4338ca);
+    -fx-effect: dropshadow(gaussian, rgba(79, 70, 229, 0.35), 12, 0, 0, 4);
+}
+
+.button:pressed {
+    -fx-background-color: #3730a3;
+    -fx-effect: none;
+}

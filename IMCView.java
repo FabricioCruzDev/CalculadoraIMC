@@ -13,9 +13,13 @@ public class IMCView extends Application {
     
     @Override
     public void start(Stage stage) {
-      
-        stage.setTitle("Calculadora IMC");
         
+        // Declaração dos elementos
+        stage.setTitle("Calculadora IMC");
+
+        Label lblTitle = new Label("Calculadora IMC");
+        lblTitle.getStyleClass().add("title");
+               
         Label lblPeso = new Label("Peso: ");
         TextField fieldPeso = new TextField();
         fieldPeso.setPromptText("Digite o seu peso");
@@ -27,15 +31,18 @@ public class IMCView extends Application {
         Label lblResultado = new Label("Resultado: ");
  
         Button btnCalcular = new Button("Calcular");
+        
+        // Chamada do método gerar resultado
         btnCalcular.setOnAction(event -> {
             double peso = Double.parseDouble(fieldPeso
                 .getText().trim());
             double altura = Double.parseDouble(fieldAltura
                 .getText().trim());
             
-            lblResultado.setText("Resultado" + gerarResultado(peso, altura));
+            lblResultado.setText("Resultado: \n\n" + gerarResultado(peso, altura));
         });
         
+        // Montagem do layout
         GridPane gridPane = new GridPane();
         gridPane.setHgap(10);
         gridPane.setVgap(10);
@@ -44,14 +51,16 @@ public class IMCView extends Application {
         gridPane.addRow(0, lblPeso, fieldPeso);
         gridPane.addRow(1, lblAltura, fieldAltura);
 
-        VBox layout = new VBox(gridPane, btnCalcular, lblResultado);
+        VBox layout = new VBox(lblTitle, gridPane, btnCalcular, lblResultado);
 
-        Scene scene = new Scene(layout, 500, 600);
+        Scene scene = new Scene(layout, 400, 550);
+        scene.getStylesheets().add("file:///home/fabricio/dev/java_udemy/projetos/CalculadoraIMC/style.css");
 
         stage.setScene(scene);
         stage.show();
     }
 
+    // Cria uma instância da classe para conseguir o resultado
     private String gerarResultado(double peso, double altura){
         IMC imc = new IMC(peso, altura);
         double resultado = imc.calcularIMC();
@@ -63,7 +72,3 @@ public class IMCView extends Application {
         launch(args);
     }
 }
-
-
-
-
