@@ -29,6 +29,13 @@
     -fx-text-fill: #475569;
 }
 
+.label.result {
+    -fx-font-family: "Arial", "System", sans-serif;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2b1665;
+}
+
 /* Estiliza todos os TextFields */
 .text-field {
     -fx-background-color: #f8fafc;
