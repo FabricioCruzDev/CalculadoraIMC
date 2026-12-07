@@ -1,4 +1,5 @@
 import java.io.File;
+import java.text.NumberFormat;
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.scene.control.Button;
@@ -28,7 +29,7 @@ public class IMCView extends Application {
         Label lblAltura = new Label("Altura: ");
         TextField fieldAltura = new TextField();
         fieldAltura.setPromptText("Digite... ex 1.28");
-
+ 
         Label lblResultado = new Label();
         lblResultado.getStyleClass().add("result");
  
@@ -37,12 +38,15 @@ public class IMCView extends Application {
           
         // Chamada do método gerar resultado
         btnCalcular.setOnAction(event -> {
+                String formatedPeso = fieldPeso.getText().trim().replace(",", ".");
+                String formatedAltura = fieldAltura.getText().trim().replace(",", ("."));
             try {
-                double peso = Double.parseDouble(fieldPeso.getText().trim());
-                double altura = Double.parseDouble(fieldAltura.getText().trim());
+                double peso = Double.parseDouble(formatedPeso);
+                double altura = Double.parseDouble(formatedAltura);
                 lblResultado.setText(gerarResultado(peso, altura));
-            } catch (Exception e) {
-                lblResultado.setText("Os valores informados não são válidos");
+            } catch (NumberFormatException e) {
+                lblResultado.setText("Valores válidos!\nDigite números inteiros ou decimais");
+                lblResultado.getStyleClass().add("error");
             }
         });
 
@@ -57,7 +61,7 @@ public class IMCView extends Application {
 
         VBox layout = new VBox(lblTitle, gridPane, btnCalcular, lblResultado);
 
-        Scene scene = new Scene(layout, 380, 400);
+        Scene scene = new Scene(layout, 420, 480);
         scene.getStylesheets().add("file:///home/fabricio/dev/java_udemy/projetos/CalculadoraIMC/style.css");
 
         stage.setScene(scene);

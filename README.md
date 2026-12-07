@@ -1,3 +1,4 @@
+Markdown
 # CalculadoraIMC
 
 Projeto em Java desenvolvido no **Curso Java Completo** do Professor Arnaldo Souza.
@@ -19,23 +20,22 @@ Foi desenvolvido **antes** de assistir à aula correspondente.
 - Implementei tratamento de erros com mensagens claras, orientando o usuário sobre como digitar as informações corretamente.
 - Utilizei recursos de IA para definir a identidade visual do projeto (`style.css`).
 
+### Melhorias após análise e sugestões do professor
+
+- Aceitação de **vírgula e ponto** como separador decimal para peso e altura.
+- Tratamento explícito de `NumberFormatException` para entradas numéricas inválidas.
+
 ---
 
 ## Estrutura do Projeto
+
 .
-
 ├── CalculadoraIMC.java      # Classe principal
-
 ├── IMC.java                 # Lógica de cálculo e classificação do IMC
-
 ├── IMCView.java             # Interface com o usuário (JavaFX)
-
 ├── style.css                # Estilos (identidade visual)
-
 ├── README.md
-
 └── .gitignore
-
 
 ## Tabela de Classificação de IMC
 
@@ -48,7 +48,6 @@ Foi desenvolvido **antes** de assistir à aula correspondente.
 | 30 – 34,99      | Obesidade grau I               |
 | 35 – 39,99      | Obesidade grau II (severa)     |
 | Acima de 40     | Obesidade grau III (mórbida)   |
-
 
 Obs.: IMC é uma ferramenta de triagem e não um diagnóstico definitivo da
 composição corporal ou da saúde de um indivíduo, consulte um profissional
